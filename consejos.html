@@ -24,7 +24,50 @@
             </div>
         </div>
     </nav>
+<div class="container my-5">
+    <h2>Buenas Prácticas</h2>
+    <ul class="list-group mb-4">
+        <li class="list-group-item">Usa contraseñas seguras.</li>
+        <li class="list-group-item">Activa la autenticación en dos pasos (2FA).</li>
+    </ul>
 
+    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#testModal">
+        Hacer Test de Seguridad
+    </button>
+
+    <hr>
+
+    <h3>Contáctanos</h3>
+    <form id="formulario-contacto">
+        <div class="mb-3">
+            <label>Email</label>
+            <input type="email" class="form-control" id="email" required>
+        </div>
+        <div class="mb-3">
+            <label>Mensaje</label>
+            <textarea class="form-control" id="mensaje" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-success">Enviar</button>
+        <div id="mensaje-exito" class="mt-2 text-success" style="display:none;">¡Mensaje enviado!</div>
+    </form>
+</div>
+
+<div class="modal fade" id="testModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Test de Seguridad</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <p>1. ¿Es seguro usar "123456" como contraseña?</p>
+                <button class="btn btn-danger btn-respuesta" data-correcta="no">Sí</button>
+                <button class="btn btn-success btn-respuesta" data-correcta="si">No</button>
+                <div id="resultado-test" class="mt-3"></div>
+            </div>
+        </div>
+    </div>
+</div>
     <footer class="bg-dark text-white text-center py-3 mt-5">
         <p>Proyecto Ciberseguridad &copy; 2025</p>
     </footer>
